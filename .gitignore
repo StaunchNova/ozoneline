@@ -11,6 +11,19 @@ Desktop.ini
 .env.*
 !.env.example
 
+# Node.js dependencies and local credentials
+**/node_modules/
+server/.env
+server/.env.*
+!server/.env.example
+server/data/
+
+# Private key material (never commit)
+*.pem
+*.key
+*.p12
+*.pfx
+
 # Dependencies and generated build output (if added later)
 node_modules/
 dist/
